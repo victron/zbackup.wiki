@@ -1,1 +1,1 @@
-### _truecrypt, currently not supported under FreeBsd 10.1 in reason 'fuse' module problem_
+### _truecrypt, currently not supported under FreeBsd 10.1 in reason 'fuse' module problem in kernel_
