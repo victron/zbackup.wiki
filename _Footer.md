@@ -1,1 +1,1 @@
-footer
+### _truecrypt, currently not supported under FreeBsd 10.1 in reason 'fuse' module problem_
